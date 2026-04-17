@@ -1,0 +1,1436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M20 Capital Group | Independent Investment Advisory</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- PARTICLE CANVAS -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo" data-page="home">
+        <span class="logo-m20">M20</span>
+        <span class="logo-sub">Capital Group</span>
+      </a>
+      <div class="nav-center">
+        <div class="nav-dropdown">
+          <button class="nav-btn">M20 Products &amp; Services <span class="chevron">▾</span></button>
+          <div class="dropdown-menu">
+            <a href="#screened-off-market" class="dropdown-item" data-page="screened-off-market">Screened Off-Market</a>
+            <a href="#investment-portfolio" class="dropdown-item" data-page="investment-portfolio">Investment Portfolio</a>
+            <a href="#due-diligence" class="dropdown-item" data-page="due-diligence">IES Due Diligence &amp; Deal Validation</a>
+            <a href="#comparable-analysis" class="dropdown-item" data-page="comparable-analysis">IES Opportunities &amp; Comparable Analysis</a>
+            <a href="#executive-advisory" class="dropdown-item" data-page="executive-advisory">Executive Advisory</a>
+            <a href="#business-advisory" class="dropdown-item" data-page="business-advisory">Business Advisory</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <button class="nav-btn">M20 Research &amp; Resources <span class="chevron">▾</span></button>
+          <div class="dropdown-menu">
+            <a href="#case-studies" class="dropdown-item" data-page="case-studies">Investment Case Studies</a>
+            <a href="#library" class="dropdown-item" data-page="library">M20 Library</a>
+            <a href="#analyze-deal" class="dropdown-item" data-page="analyze-deal">Analyze a Deal</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <button class="nav-btn">Why M20 <span class="chevron">▾</span></button>
+          <div class="dropdown-menu">
+            <a href="#home" class="dropdown-item" data-page="home">Home</a>
+            <a href="#our-team" class="dropdown-item" data-page="our-team">Our Team</a>
+            <a href="#who-we-are" class="dropdown-item" data-page="who-we-are">Who We Are</a>
+            <a href="#contact" class="dropdown-item" data-page="contact">Contact</a>
+          </div>
+        </div>
+      </div>
+      <div class="nav-right">
+        <a href="#contact" class="nav-cta" data-page="contact">Request Advisory</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <div class="mobile-section-title">Products &amp; Services</div>
+      <a href="#screened-off-market" class="mobile-link" data-page="screened-off-market">Screened Off-Market</a>
+      <a href="#investment-portfolio" class="mobile-link" data-page="investment-portfolio">Investment Portfolio</a>
+      <a href="#due-diligence" class="mobile-link" data-page="due-diligence">IES Due Diligence &amp; Deal Validation</a>
+      <a href="#comparable-analysis" class="mobile-link" data-page="comparable-analysis">IES Opportunities &amp; Comparable Analysis</a>
+      <a href="#executive-advisory" class="mobile-link" data-page="executive-advisory">Executive Advisory</a>
+      <a href="#business-advisory" class="mobile-link" data-page="business-advisory">Business Advisory</a>
+      <div class="mobile-section-title">Research &amp; Resources</div>
+      <a href="#case-studies" class="mobile-link" data-page="case-studies">Investment Case Studies</a>
+      <a href="#library" class="mobile-link" data-page="library">M20 Library</a>
+      <a href="#analyze-deal" class="mobile-link" data-page="analyze-deal">Analyze a Deal</a>
+      <div class="mobile-section-title">Why M20</div>
+      <a href="#home" class="mobile-link" data-page="home">Home</a>
+      <a href="#our-team" class="mobile-link" data-page="our-team">Our Team</a>
+      <a href="#who-we-are" class="mobile-link" data-page="who-we-are">Who We Are</a>
+      <a href="#contact" class="mobile-link" data-page="contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- ===================== PAGE: HOME ===================== -->
+  <section class="page active" id="home">
+    <!-- Hero -->
+    <div class="hero">
+      <div class="hero-bg">
+        <div class="hero-orb orb1"></div>
+        <div class="hero-orb orb2"></div>
+        <div class="hero-orb orb3"></div>
+        <div class="hero-grid"></div>
+      </div>
+      <div class="hero-content">
+        <div class="hero-badge reveal-up">Independent Investment Advisory</div>
+        <h1 class="hero-title reveal-up delay-1">
+          You deserve<br/>
+          <em>the truth</em> —<br/>
+          not a pitch.
+        </h1>
+        <p class="hero-subtitle reveal-up delay-2">
+          M20 Capital Group helps private investors, family offices, and value creators with validating the investment opportunities ecosystem and fundamentals of success — with objective of zero capital losses, positioned for asymmetric risk-adjusted returns.
+        </p>
+        <div class="hero-actions reveal-up delay-3">
+          <a href="#screened-off-market" class="btn-primary" data-page="screened-off-market">Explore Opportunities</a>
+          <a href="#who-we-are" class="btn-ghost" data-page="who-we-are">Our Mandate</a>
+        </div>
+        <div class="hero-stats reveal-up delay-4">
+          <div class="stat-item">
+            <span class="stat-num" data-count="24">0</span>
+            <span class="stat-label">Opportunities Screened</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num" data-count="99">0</span><span class="stat-pct">%</span>
+            <span class="stat-label">Client Satisfaction</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num" data-count="4000">0</span><span class="stat-pct">+</span>
+            <span class="stat-label">Professional Consultations</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-3d-container reveal-right">
+        <div class="cube-wrapper">
+          <div class="cube">
+            <div class="cube-face front"><span>UAE</span></div>
+            <div class="cube-face back"><span>KSA</span></div>
+            <div class="cube-face left"><span>EGY</span></div>
+            <div class="cube-face right"><span>GCC</span></div>
+            <div class="cube-face top"><span>M20</span></div>
+            <div class="cube-face bottom"><span>IES</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Intelligence Platform Section -->
+    <div class="section intelligence-section">
+      <div class="section-header reveal-up">
+        <div class="section-tag">Intelligence Platform</div>
+        <h2 class="section-title">Access Investment Intelligence<br/>Awareness Platform</h2>
+        <p class="section-sub">Decision-grade regional intelligence across UAE, Saudi Arabia, and Egypt. Built for strategic capital allocation and efficient execution through controlled risk.</p>
+      </div>
+      <div class="intelligence-cards">
+        <div class="intel-card reveal-up delay-1" data-tilt>
+          <div class="intel-card-inner">
+            <div class="intel-card-front">
+              <div class="intel-icon">
+                <svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="28" stroke="var(--gold)" stroke-width="1.5" fill="none"/><path d="M15 30 Q22 20 30 30 Q38 40 45 30" stroke="var(--gold)" stroke-width="2" fill="none"/><circle cx="30" cy="30" r="4" fill="var(--gold)"/></svg>
+              </div>
+              <h3>Country Opportunity Outlook</h3>
+              <p class="intel-region">UAE · KSA · Egypt</p>
+              <p>A country-by-country breakdown of where returns are structurally forming and where investors are mispricing risk. Built to guide capital allocation across the Middle East.</p>
+              <div class="intel-flip-hint">Hover to explore →</div>
+            </div>
+            <div class="intel-card-back">
+              <h3>What's Inside</h3>
+              <ul>
+                <li>Structural return formation analysis</li>
+                <li>Risk mispricing identification</li>
+                <li>Capital allocation guidance</li>
+                <li>Cross-border opportunity mapping</li>
+              </ul>
+              <a href="#contact" class="btn-gold-sm" data-page="contact">Access the Brief</a>
+            </div>
+          </div>
+        </div>
+        <div class="intel-card reveal-up delay-2" data-tilt>
+          <div class="intel-card-inner">
+            <div class="intel-card-front">
+              <div class="intel-icon">
+                <svg viewBox="0 0 60 60"><rect x="8" y="8" width="44" height="44" rx="4" stroke="var(--gold)" stroke-width="1.5" fill="none"/><line x1="20" y1="35" x2="20" y2="45" stroke="var(--gold)" stroke-width="2"/><line x1="30" y1="25" x2="30" y2="45" stroke="var(--gold)" stroke-width="2"/><line x1="40" y1="15" x2="40" y2="45" stroke="var(--gold)" stroke-width="2"/><path d="M14 32 L20 25 L30 30 L40 18 L46 22" stroke="var(--gold-bright)" stroke-width="1.5" fill="none"/></svg>
+              </div>
+              <h3>Capital Failure Analysis &amp; Prevention</h3>
+              <p class="intel-region">Institutional Breakdown</p>
+              <p>An institutional breakdown of why private market investments collapse, and how disciplined underwriting prevents irreversible capital impairment.</p>
+              <div class="intel-flip-hint">Hover to explore →</div>
+            </div>
+            <div class="intel-card-back">
+              <h3>What's Inside</h3>
+              <ul>
+                <li>Capital failure root cause analysis</li>
+                <li>Underwriting discipline framework</li>
+                <li>Irreversible loss prevention strategies</li>
+                <li>Portfolio stress scenarios</li>
+              </ul>
+              <a href="#contact" class="btn-gold-sm" data-page="contact">Failure Risk Audit</a>
+            </div>
+          </div>
+        </div>
+        <div class="intel-card reveal-up delay-3" data-tilt>
+          <div class="intel-card-inner">
+            <div class="intel-card-front">
+              <div class="intel-icon">
+                <svg viewBox="0 0 60 60"><path d="M10 50 L10 20 L20 20 L20 30 L30 10 L40 25 L50 15 L50 50 Z" stroke="var(--gold)" stroke-width="1.5" fill="none"/><path d="M10 50 L50 50" stroke="var(--gold)" stroke-width="1.5"/><circle cx="30" cy="10" r="3" fill="var(--gold)"/></svg>
+              </div>
+              <h3>Legal Structuring &amp; Capital Protection</h3>
+              <p class="intel-region">Deal Architecture</p>
+              <p>Most private-market losses are not caused by bad deals — they are caused by weak enforceability, unclear contracts, and misaligned counterparties.</p>
+              <div class="intel-flip-hint">Hover to explore →</div>
+            </div>
+            <div class="intel-card-back">
+              <h3>What's Inside</h3>
+              <ul>
+                <li>Enforceability assessment framework</li>
+                <li>Contract clarity review</li>
+                <li>Counterparty alignment analysis</li>
+                <li>Structural protection blueprint</li>
+              </ul>
+              <a href="#contact" class="btn-gold-sm" data-page="contact">Review Structuring Framework</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Library CTA -->
+    <div class="section library-cta-section reveal-up">
+      <div class="library-cta-inner">
+        <div class="library-cta-text">
+          <div class="section-tag">M20 Intelligence Library</div>
+          <h2>"Institutional-grade intelligence<br/>across GCC and Egypt"</h2>
+          <p>In-depth market analysis and research guiding disciplined capital allocations across the Middle East.</p>
+          <a href="#library" class="btn-primary" data-page="library">Access Library</a>
+        </div>
+        <div class="library-cta-visual">
+          <div class="floating-card fc1"><span>GCC Capital Rotation</span></div>
+          <div class="floating-card fc2"><span>Saudi Vision 2030</span></div>
+          <div class="floating-card fc3"><span>Egypt's Reset</span></div>
+          <div class="floating-card fc4"><span>UAE Regulatory Alpha</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Quote -->
+    <div class="section quote-section reveal-up">
+      <div class="quote-inner">
+        <div class="quote-mark">"</div>
+        <blockquote>Invest in the future you want to create.</blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PAGE: WHO WE ARE ===================== -->
+  <section class="page" id="who-we-are">
+    <div class="page-hero">
+      <div class="page-hero-bg"></div>
+      <div class="page-hero-content">
+        <div class="section-tag reveal-up">About Us</div>
+        <h1 class="page-title reveal-up delay-1">Who We Are</h1>
+        <p class="page-subtitle reveal-up delay-2">M20 Capital Group is an independent investment advisory firm serving private investors and family offices across the UAE, Saudi Arabia, and Egypt.</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="about-grid">
+        <div class="about-text reveal-left">
+          <p class="lead-text">We help clients evaluate opportunities, manage downside risk, and make clearer allocation decisions through structured analysis and disciplined due diligence.</p>
+          <p>Our mandate is investor-aligned. We do not accept compensation from brokers, developers, or transaction counterparties.</p>
+          <div class="gold-line"></div>
+          <p>This independence is not a differentiator — it is the foundation. Without it, advice cannot be trusted.</p>
+        </div>
+        <div class="stats-grid reveal-right">
+          <div class="stat-box">
+            <div class="stat-box-num" data-count="24">0</div>
+            <div class="stat-box-label">Lifetime Investment Opportunities Screened</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-box-num" data-count="16">0</div>
+            <div class="stat-box-label">Expert Advisory Engagements</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-box-num" data-count="4000">0</div>
+            <div class="stat-box-label">Professional Consultations</div>
+          </div>
+          <div class="stat-box gold">
+            <div class="stat-box-num" data-count="99">0</div><span class="stat-pct-inline">%</span>
+            <div class="stat-box-label">Client Satisfaction</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mission & Vision -->
+    <div class="section mvv-section">
+      <div class="mvv-card reveal-up delay-1">
+        <div class="mvv-icon">◈</div>
+        <h3>Our Mission</h3>
+        <p>To help private investors, family offices, and strategic operators protect capital and pursue high-quality opportunities across the UAE, Saudi Arabia, and Egypt — through risk-first screening, structured analysis, and investor-aligned advisory.</p>
+      </div>
+      <div class="mvv-card reveal-up delay-2">
+        <div class="mvv-icon">◇</div>
+        <h3>Our Vision</h3>
+        <p>To raise the standard of investment decision-making across the Middle East by building a trusted ecosystem of independent intelligence, disciplined due diligence, and execution-grade advisory.</p>
+      </div>
+    </div>
+
+    <!-- Approach -->
+    <div class="section approach-section">
+      <div class="section-header reveal-up">
+        <div class="section-tag">Methodology</div>
+        <h2 class="section-title">Our Approach</h2>
+        <p class="section-sub">Professionalism and Expertise</p>
+      </div>
+      <div class="approach-pipeline">
+        <div class="approach-step reveal-up delay-1">
+          <div class="step-number">01</div>
+          <div class="step-content">
+            <h4>Mandate First</h4>
+            <p>We begin by defining capital objectives, risk tolerance, liquidity needs, and time horizon — before reviewing any opportunity.</p>
+          </div>
+          <div class="step-connector"></div>
+        </div>
+        <div class="approach-step reveal-up delay-2">
+          <div class="step-number">02</div>
+          <div class="step-content">
+            <h4>Risk Before Return</h4>
+            <p>We assess downside exposure, governance risk, legal vulnerability, and fee leakage before discussing upside scenarios.</p>
+          </div>
+          <div class="step-connector"></div>
+        </div>
+        <div class="approach-step reveal-up delay-3">
+          <div class="step-number">03</div>
+          <div class="step-content">
+            <h4>Independent Validation</h4>
+            <p>We test assumptions using cross-checks, market comparables, and third-party verification — not pitch decks.</p>
+          </div>
+          <div class="step-connector"></div>
+        </div>
+        <div class="approach-step reveal-up delay-4">
+          <div class="step-number">04</div>
+          <div class="step-content">
+            <h4>Execution Reality</h4>
+            <p>We stress-test whether the deal can be executed: approvals, timelines, counterparties, jurisdiction friction, and operational feasibility.</p>
+          </div>
+          <div class="step-connector"></div>
+        </div>
+        <div class="approach-step reveal-up delay-5">
+          <div class="step-number">05</div>
+          <div class="step-content">
+            <h4>Monitoring &amp; Intervention</h4>
+            <p>For retained clients, we track developments that affect valuation, execution, and exit timing — and advise when to hold, renegotiate, or exit early.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Partnerships -->
+    <div class="section partnerships-section reveal-up">
+      <div class="section-tag" style="text-align:center;margin-bottom:2rem;">Our Partnerships</div>
+      <div class="partners-bar">
+        <div class="partner-logo">Partner I</div>
+        <div class="partner-logo">Partner II</div>
+        <div class="partner-logo">Partner III</div>
+        <div class="partner-logo">Partner IV</div>
+        <div class="partner-logo">Partner V</div>
+        <div class="partner-logo">Partner VI</div>
+        <div class="partner-logo">Partner VII</div>
+        <div class="partner-logo">Partner VIII</div>
+        <div class="partner-logo">Partner IX</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PAGE: OUR TEAM ===================== -->
+  <section class="page" id="our-team">
+    <div class="page-hero">
+      <div class="page-hero-bg"></div>
+      <div class="page-hero-content">
+        <div class="section-tag reveal-up">The People Behind M20</div>
+        <h1 class="page-title reveal-up delay-1">Our Experienced Team</h1>
+        <p class="page-subtitle reveal-up delay-2">Leading the Way in Investment Consulting</p>
+      </div>
+    </div>
+    <div class="section">
+      <div class="team-grid">
+        <div class="team-card reveal-up delay-1" data-tilt>
+          <div class="team-card-inner">
+            <div class="team-card-front">
+              <div class="team-avatar">
+                <div class="avatar-initials">RP</div>
+              </div>
+              <h3>Ryan Pitt</h3>
+              <p class="team-company">Francis &amp; Co</p>
+              <p class="team-role">VP, Product Marketing</p>
+              <div class="team-flip-hint">View Profile →</div>
+            </div>
+            <div class="team-card-back">
+              <h3>Ryan Pitt</h3>
+              <p class="team-role-back">VP, Product Marketing</p>
+              <p>Strategic marketing leader with deep expertise in investment product positioning across GCC markets.</p>
+              <div class="team-social">
+                <span class="social-dot"></span>
+                <span class="social-dot"></span>
+                <span class="social-dot"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="team-card reveal-up delay-2" data-tilt>
+          <div class="team-card-inner">
+            <div class="team-card-front">
+              <div class="team-avatar">
+                <div class="avatar-initials">LJ</div>
+              </div>
+              <h3>Lea Johnson</h3>
+              <p class="team-company">Gracier.io</p>
+              <p class="team-role">Head of Customer Care</p>
+              <div class="team-flip-hint">View Profile →</div>
+            </div>
+            <div class="team-card-back">
+              <h3>Lea Johnson</h3>
+              <p class="team-role-back">Head of Customer Care</p>
+              <p>Client relationship specialist focused on delivering white-glove service to family offices and HNWIs.</p>
+              <div class="team-social"><span class="social-dot"></span><span class="social-dot"></span><span class="social-dot"></span></div>
+            </div>
+          </div>
+        </div>
+        <div class="team-card reveal-up delay-3" data-tilt>
+          <div class="team-card-inner">
+            <div class="team-card-front">
+              <div class="team-avatar">
+                <div class="avatar-initials">JA</div>
+              </div>
+              <h3>Jay Anthony</h3>
+              <p class="team-company">Trendall</p>
+              <p class="team-role">Global Development Lead</p>
+              <div class="team-flip-hint">View Profile →</div>
+            </div>
+            <div class="team-card-back">
+              <h3>Jay Anthony</h3>
+              <p class="team-role-back">Global Development Lead</p>
+              <p>International business development expert with a focus on cross-border investment opportunities in MENA.</p>
+              <div class="team-social"><span class="social-dot"></span><span class="social-dot"></span><span class="social-dot"></span></div>
+            </div>
+          </div>
+        </div>
+        <div class="team-card reveal-up delay-4" data-tilt>
+          <div class="team-card-inner">
+            <div class="team-card-front">
+              <div class="team-avatar">
+                <div class="avatar-initials">SM</div>
+              </div>
+              <h3>Sylvia Mortisova</h3>
+              <p class="team-company">BusDee</p>
+              <p class="team-role">Talent Advisor, Founder</p>
+              <div class="team-flip-hint">View Profile →</div>
+            </div>
+            <div class="team-card-back">
+              <h3>Sylvia Mortisova</h3>
+              <p class="team-role-back">Talent Advisor, Founder</p>
+              <p>Founder-level advisor bringing institutional talent strategies to high-growth investment firms across the region.</p>
+              <div class="team-social"><span class="social-dot"></span><span class="social-dot"></span><span class="social-dot"></span></div>
+            </div>
+          </div>
+        </div>
+        <div class="team-card reveal-up delay-5" data-tilt>
+          <div class="team-card-inner">
+            <div class="team-card-front">
+              <div class="team-avatar">
+                <div class="avatar-initials">JR</div>
+              </div>
+              <h3>James Rivera</h3>
+              <p class="team-company">Moore.io</p>
+              <p class="team-role">Vertical Marketing</p>
+              <div class="team-flip-hint">View Profile →</div>
+            </div>
+            <div class="team-card-back">
+              <h3>James Rivera</h3>
+              <p class="team-role-back">Vertical Marketing</p>
+              <p>Vertical market specialist with expertise in targeting institutional investors and family offices across GCC.</p>
+              <div class="team-social"><span class="social-dot"></span><span class="social-dot"></span><span class="social-dot"></span></div>
+            </div>
+          </div>
+        </div>
+        <div class="team-card reveal-up" style="animation-delay:0.6s" data-tilt>
+          <div class="team-card-inner">
+            <div class="team-card-front">
+              <div class="team-avatar">
+                <div class="avatar-initials">JO</div>
+              </div>
+              <h3>Jane O'Hara</h3>
+              <p class="team-company">Neem.co</p>
+              <p class="team-role">Head of People Operations</p>
+              <div class="team-flip-hint">View Profile →</div>
+            </div>
+            <div class="team-card-back">
+              <h3>Jane O'Hara</h3>
+              <p class="team-role-back">Head of People Operations</p>
+              <p>Operations leader ensuring that M20's advisory teams deliver consistent, high-quality mandates across all engagements.</p>
+              <div class="team-social"><span class="social-dot"></span><span class="social-dot"></span><span class="social-dot"></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PAGE: SCREENED OFF-MARKET ===================== -->
+  <section class="page" id="screened-off-market">
+    <div class="page-hero">
+      <div class="page-hero-bg"></div>
+      <div class="page-hero-content">
+        <div class="section-tag reveal-up">M20 Products &amp; Services</div>
+        <h1 class="page-title reveal-up delay-1">Screened Market / Off-Market Opportunities</h1>
+        <p class="page-subtitle reveal-up delay-2">Want to create investment opportunities screened for risk and analysis</p>
+        <div class="hero-badges reveal-up delay-3">
+          <span class="badge">Confidential</span>
+          <span class="badge">No Obligation</span>
+          <span class="badge">Conflict-Free</span>
+        </div>
+        <a href="#contact" class="btn-primary reveal-up delay-4" data-page="contact">Request a Private Discussion</a>
+      </div>
+    </div>
+
+    <div class="section service-content">
+      <div class="reality-block reveal-up">
+        <div class="reality-label">The Reality</div>
+        <h2>The Reality of "Strategic Investing"</h2>
+        <p>Market / Off-Market access can create real advantage — but only when governance, structure, and exit terms are verified early. We help investors separate true opportunities from hidden risk before time or capital is committed.</p>
+      </div>
+
+      <div class="two-col-service">
+        <div class="service-col reveal-left">
+          <h3 class="col-title">Our Role</h3>
+          <p>We help investors evaluate opportunities before considered as the right investment. The objective is simple: eliminate bad deals early, and improve the success rate of harvesting the risk adjusted returns.</p>
+        </div>
+        <div class="service-col reveal-right">
+          <h3 class="col-title">What You Get</h3>
+          <ul class="service-list">
+            <li>An investment opportunities pipeline aligned with your financial objective/mandate</li>
+            <li>Screening outcome: <strong>Proceed / Caution / Reject</strong></li>
+            <li>Key risk drivers and deal weaknesses in plain language</li>
+            <li>Structuring guidance: entry terms, governance, exit mechanics</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Pipeline Steps -->
+      <div class="pipeline-section reveal-up">
+        <div class="section-header">
+          <div class="section-tag">Process</div>
+          <h2 class="section-title">How The Mandate Works</h2>
+        </div>
+        <div class="pipeline">
+          <div class="pipeline-step">
+            <div class="pipeline-node"><span>1</span></div>
+            <div class="pipeline-line"></div>
+            <div class="pipeline-content">
+              <h4>Mandate Calibration</h4>
+              <p>Capital size, return targets, liquidity needs, and jurisdiction preferences.</p>
+            </div>
+          </div>
+          <div class="pipeline-step">
+            <div class="pipeline-node"><span>2</span></div>
+            <div class="pipeline-line"></div>
+            <div class="pipeline-content">
+              <h4>Screening Before Engagement</h4>
+              <p>Opportunities are filtered before they reach your time or reputation.</p>
+            </div>
+          </div>
+          <div class="pipeline-step">
+            <div class="pipeline-node"><span>3</span></div>
+            <div class="pipeline-line last"></div>
+            <div class="pipeline-content">
+              <h4>Decision and Execution Support</h4>
+              <p>If you proceed, we guide structure, negotiation priorities, and risk controls.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Monitoring -->
+      <div class="monitoring-section reveal-up">
+        <h3>What We Monitor After Engagement</h3>
+        <div class="monitor-cols">
+          <div class="monitor-col">
+            <h4>Off-Market Opportunities</h4>
+            <p>For retained clients, we monitor developments that can impair execution, valuation, or exit timing.</p>
+            <ul>
+              <li>Regulatory and legal shifts (Validated by local and international legal advisors)</li>
+              <li>Liquidity and exit risk</li>
+              <li>Counterparty and governance issues</li>
+              <li>Structural leakage (fees, terms, misalignment)</li>
+            </ul>
+          </div>
+          <div class="monitor-col">
+            <h4>Market Opportunities</h4>
+            <p>For retained clients, we continuously assess portfolio positioning and market developments.</p>
+            <ul>
+              <li>Portfolio concentration and allocation drift relative to mandate</li>
+              <li>Rebalancing triggers under changing macro or sector conditions</li>
+              <li>Performance versus benchmark and underwriting assumptions</li>
+              <li>Downside risk exposure and volatility sensitivity</li>
+              <li>Liquidity positioning and exit timing discipline</li>
+              <li>Ongoing sector and comparable valuation monitoring</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="service-cta reveal-up">
+        <blockquote class="service-quote">"We screen the opportunity, identify the failure points, and advise on whether to proceed — before capital is committed."</blockquote>
+        <div class="cta-buttons">
+          <a href="#contact" class="btn-primary" data-page="contact">Schedule a Confidential Review</a>
+          <a href="#case-studies" class="btn-ghost" data-page="case-studies">Review Mandate Cases</a>
+        </div>
+        <p class="response-note">We respond within 24–48 hours.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PAGE: INVESTMENT PORTFOLIO ===================== -->
+  <section class="page" id="investment-portfolio">
+    <div class="page-hero">
+      <div class="page-hero-bg"></div>
+      <div class="page-hero-content">
+        <div class="section-tag reveal-up">M20 Products &amp; Services</div>
+        <h1 class="page-title reveal-up delay-1">Dynamic Investment &amp; Portfolio Consultation</h1>
+        <p class="page-subtitle reveal-up delay-2">Independent portfolio oversight focused on risk, concentration, liquidity, and capital allocation discipline.</p>
+        <div class="hero-badges reveal-up delay-3">
+          <span class="badge">Confidential</span>
+          <span class="badge">No Obligation</span>
+          <span class="badge">Conflict-Free</span>
+        </div>
+        <a href="#contact" class="btn-primary reveal-up delay-4" data-page="contact">Request a Private Discussion</a>
+      </div>
+    </div>
+    <div class="section service-content">
+      <div class="reality-block reveal-up">
+        <div class="reality-label">The Reality</div>
+        <h2>Most Portfolios Drift Over Time</h2>
+        <p>Risk becomes concentrated, liquidity assumptions become false, and new allocations are made without a clear framework. The result is avoidable drawdowns and capital trapped in the wrong exposures.</p>
+      </div>
+      <div class="two-col-service">
+        <div class="service-col reveal-left">
+          <h3 class="col-title">Our Role</h3>
+          <p>We act as an independent second set of eyes on your portfolio, stress-testing allocation decisions, identifying hidden risk, and tightening your capital strategy before you deploy additional funds.</p>
+        </div>
+        <div class="service-col reveal-right">
+          <h3 class="col-title">What You Get</h3>
+          <ul class="service-list">
+            <li>A clear portfolio risk map (Concentration, liquidity, correlation)</li>
+            <li>Allocation review with practical rebalancing priorities</li>
+            <li>Downside and stress scenarios based on regional realities</li>
+            <li>A disciplined deployment plan for new capital (timing, sizing, sequencing)</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Phase Architecture -->
+      <div class="pipeline-section reveal-up">
+        <div class="section-header">
+          <div class="section-tag">Architecture</div>
+          <h2 class="section-title">Portfolio Lifecycle Architecture</h2>
+        </div>
+        <div class="phase-grid">
+          <div class="phase-card reveal-up delay-1">
+            <div class="phase-num">Phase 1</div>
+            <h4>Investor Profiling</h4>
+            <p>Define baseline financial objectives — risk tolerance, liquidity needs, and return targets.</p>
+            <div class="phase-gate">Gate 1 · IPS Document</div>
+          </div>
+          <div class="phase-card reveal-up delay-2">
+            <div class="phase-num">Phase 2</div>
+            <h4>Strategic Allocation</h4>
+            <p>Build the core portfolio foundation with long-term asset class weights and diversification baselines.</p>
+            <div class="phase-gate">Gate 2 · Baseline Model</div>
+          </div>
+          <div class="phase-card reveal-up delay-3">
+            <div class="phase-num">Phase 3</div>
+            <h4>Tactical Tilts</h4>
+            <p>Define tactical overlay adjustments aligned to mandate and market conditions.</p>
+            <div class="phase-gate">Gate 3 · Tactical Overlay</div>
+          </div>
+          <div class="phase-card reveal-up delay-4">
+            <div class="phase-num">Phase 4</div>
+            <h4>Dynamic Rebalancing</h4>
+            <p>Algorithmic risk control — drift monitoring, tax-loss harvesting, and systematic rebalancing.</p>
+            <div class="phase-gate">Gate 4 · Trade Ledger</div>
+          </div>
+          <div class="phase-card reveal-up delay-5">
+            <div class="phase-num">Phase 5</div>
+            <h4>Alpha &amp; Alternatives</h4>
+            <p>Enhance yield via non-correlated assets — PE, Real Estate, Private Credit, and structured notes.</p>
+            <div class="phase-gate">Gate 5 · Satellite Roster</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pipeline-section reveal-up">
+        <div class="section-header"><div class="section-tag">Process</div><h2 class="section-title">How The Mandate Works</h2></div>
+        <div class="pipeline">
+          <div class="pipeline-step"><div class="pipeline-node"><span>1</span></div><div class="pipeline-line"></div><div class="pipeline-content"><h4>Portfolio Intake</h4><p>We review your current exposures, cash positioning, liabilities, and time horizon.</p></div></div>
+          <div class="pipeline-step"><div class="pipeline-node"><span>2</span></div><div class="pipeline-line"></div><div class="pipeline-content"><h4>Risk and Allocation Review</h4><p>We identify concentration risk, liquidity mismatches, and structural weaknesses.</p></div></div>
+          <div class="pipeline-step"><div class="pipeline-node"><span>3</span></div><div class="pipeline-line last"></div><div class="pipeline-content"><h4>Actionable Advisory</h4><p>You receive a clear action plan for rebalancing, new allocations, and risk controls.</p></div></div>
+        </div>
+      </div>
+
+      <div class="monitoring-section reveal-up">
+        <h3>What We Monitor After Engagement</h3>
+        <div class="monitor-cols">
+          <div class="monitor-col"><h4>Macro &amp; Policy Shifts</h4><p>Interest rates, regulation, and regional policy changes that reprice risk.</p></div>
+          <div class="monitor-col"><h4>Liquidity &amp; Exit Constraints</h4><p>Where capital can become trapped — and when to reduce exposure early.</p></div>
+          <div class="monitor-col"><h4>Concentration &amp; Correlation Risk</h4><p>Hidden overlap across assets, jurisdictions, and counterparties.</p></div>
+          <div class="monitor-col"><h4>Structural Leakage</h4><p>Fees, terms, and inefficiencies that quietly erode long-term returns.</p></div>
+        </div>
+      </div>
+
+      <div class="service-cta reveal-up">
+        <blockquote class="service-quote">"If you are deploying new capital, your portfolio should be stress-tested before the next allocation decision."</blockquote>
+        <div class="cta-buttons">
+          <a href="#contact" class="btn-primary" data-page="contact">Schedule a Confidential Review</a>
+          <a href="#case-studies" class="btn-ghost" data-page="case-studies">Review Mandate Cases</a>
+        </div>
+        <p class="response-note">We respond within 24–48 hours.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PAGE: DUE DILIGENCE ===================== -->
+  <section class="page" id="due-diligence">
+    <div class="page-hero">
+      <div class="page-hero-bg"></div>
+      <div class="page-hero-content">
+        <div class="section-tag reveal-up">M20 Products &amp; Services</div>
+        <h1 class="page-title reveal-up delay-1">Investment Due Diligence &amp; Deal Validation</h1>
+        <p class="page-subtitle reveal-up delay-2">A disciplined review of the opportunity, the structure, and the execution reality — before you commit capital.</p>
+        <div class="hero-badges reveal-up delay-3"><span class="badge">Confidential</span><span class="badge">No Obligation</span><span class="badge">Conflict-Free</span></div>
+        <a href="#contact" class="btn-primary reveal-up delay-4" data-page="contact">Request a Deal Review</a>
+      </div>
+    </div>
+    <div class="section service-content">
+      <div class="reality-block reveal-up">
+        <div class="reality-label">The Reality</div>
+        <h2>Most Deals Look Compelling — Until the Structure is Unpacked</h2>
+        <p>Returns are often overstated, risks are underpriced, and execution constraints are ignored. The goal is to test the opportunity the way a capital allocator would — not the way a seller presents it.</p>
+      </div>
+      <div class="two-col-service">
+        <div class="service-col reveal-left">
+          <h3 class="col-title">Our Role</h3>
+          <p>We act as an independent diligence partner. We identify where the deal breaks, where it holds, and what must be renegotiated before proceeding.</p>
+        </div>
+        <div class="service-col reveal-right">
+          <h3 class="col-title">What You Get</h3>
+          <ul class="service-list">
+            <li>A clear <strong>Proceed / Proceed with Conditions / Reject</strong> view</li>
+            <li>Key risks mapped across structure, governance, and execution</li>
+            <li>Financial outputs you can rely on (not marketing numbers)</li>
+            <li>Terms guidance to reduce downside and protect exit outcomes</li>
+            <li>A decision-ready summary you can act on immediately</li>
+          </ul>
+        </div>
+      </div>
+      <div class="pipeline-section reveal-up">
+        <div class="section-header"><div class="section-tag">Process</div><h2 class="section-title">How The Mandate Works</h2></div>
+        <div class="pipeline">
+          <div class="pipeline-step"><div class="pipeline-node"><span>1</span></div><div class="pipeline-line"></div><div class="pipeline-content"><h4>Deal Intake &amp; Context</h4><p>We review the opportunity package, your objectives, and the decision timeline.</p></div></div>
+          <div class="pipeline-step"><div class="pipeline-node"><span>2</span></div><div class="pipeline-line"></div><div class="pipeline-content"><h4>Diligence &amp; Validation</h4><p>We validate assumptions, stress-test execution, and isolate the true drivers of risk and return.</p></div></div>
+          <div class="pipeline-step"><div class="pipeline-node"><span>3</span></div><div class="pipeline-line last"></div><div class="pipeline-content"><h4>Decision &amp; Negotiation Support</h4><p>You receive a decision-grade verdict and guidance on how to proceed, including terms to renegotiate.</p></div></div>
+        </div>
+      </div>
+      <div class="monitoring-section reveal-up">
+        <h3>What We Monitor After Engagement</h3>
+        <div class="monitor-cols">
+          <div class="monitor-col"><h4>Performance vs. Underwriting</h4><p>We track whether results are staying aligned with the original investment case — and flag early drift before it compounds.</p></div>
+          <div class="monitor-col"><h4>Cash Flow &amp; Distribution Integrity</h4><p>We assess whether distributions are supported by sustainable operating cash flow, not short-term structuring.</p></div>
+          <div class="monitor-col"><h4>Governance &amp; Counterparty Behavior</h4><p>We monitor reporting discipline, decision-making control, and counterparty actions that can impair investor protection.</p></div>
+          <div class="monitor-col"><h4>Exit &amp; Liquidity Conditions</h4><p>We track valuation sensitivity, liquidity signals, and market conditions that can materially affect exit timing and outcomes.</p></div>
+        </div>
+      </div>
+      <div class="service-cta reveal-up">
+        <blockquote class="service-quote">"If you are considering the opportunity, we will tell you what matters, and what must be fixed, before capital is committed."</blockquote>
+        <div class="cta-buttons">
+          <a href="#contact" class="btn-primary" data-page="contact">Request a Private Discussion</a>
+          <a href="#case-studies" class="btn-ghost" data-page="case-studies">Review Mandate Cases</a>
+        </div>
+        <p class="response-note">We respond within 24–48 hours.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PAGE: COMPARABLE ANALYSIS ===================== -->
+  <section class="page" id="comparable-analysis">
+    <div class="page-hero">
+      <div class="page-hero-bg"></div>
+      <div class="page-hero-content">
+        <div class="section-tag reveal-up">M20 Products &amp; Services</div>
+        <h1 class="page-title reveal-up delay-1">IES Opportunities &amp; Comparable Analysis</h1>
+        <p class="page-subtitle reveal-up delay-2">Empower investors with another layer of available investment deals that can provide better risk-adjusted returns.</p>
+        <div class="hero-badges reveal-up delay-3"><span class="badge">Confidential</span><span class="badge">No Obligation</span><span class="badge">Conflict-Free</span></div>
+        <a href="#contact" class="btn-primary reveal-up delay-4" data-page="contact">Request Comparable Analysis</a>
+      </div>
+    </div>
+    <div class="section service-content">
+      <div class="reality-block reveal-up">
+        <div class="reality-label">The Reality</div>
+        <h2>A Deal Can Look Attractive in Isolation — and Still Be the Wrong Deployment of Capital</h2>
+        <p>Many opportunities are presented as "rare" or "high-return," but pricing is often inflated, return assumptions ignore execution challenges, risk is hidden behind marketing narratives, and investors don't compare properly because data is fragmented and incomplete.</p>
+      </div>
+      <div class="two-col-service">
+        <div class="service-col reveal-left">
+          <h3 class="col-title">Our Role</h3>
+          <p>We act as your independent benchmarking partner. We don't approve deals emotionally. We benchmark them like an institutional allocator would:</p>
+          <ul class="service-list" style="margin-top:1rem;">
+            <li>Is the return justified for the risk?</li>
+            <li>Is the pricing in line with market reality?</li>
+            <li>Is the structure competitive?</li>
+            <li>Is there a better alternative for the same capital?</li>
+          </ul>
+        </div>
+        <div class="service-col reveal-right">
+          <h3 class="col-title">What You Get</h3>
+          <ul class="service-list">
+            <li>Comparable Deal Benchmarking</li>
+            <li>Pricing &amp; Valuation sanity check</li>
+            <li>Return comparison vs market alternatives</li>
+            <li>Risk-adjusted ranking</li>
+            <li>A clear recommendation: <strong>Proceed / Proceed with Conditions / Reject</strong></li>
+            <li>Downside and stress scenarios based on regional realities</li>
+            <li>A disciplined deployment plan for new capital</li>
+          </ul>
+        </div>
+      </div>
+      <!-- 5-Phase Architecture -->
+      <div class="pipeline-section reveal-up">
+        <div class="section-header"><div class="section-tag">Architecture</div><h2 class="section-title">IES Analysis Architecture</h2></div>
+        <div class="phase-grid">
+          <div class="phase-card reveal-up delay-1"><div class="phase-num">Phase 1</div><h4>Mandate Definition</h4><p>Define expansion goals, target geography, and control sensitivities.</p><div class="phase-gate">Gate 1 · Mandate Approved</div></div>
+          <div class="phase-card reveal-up delay-2"><div class="phase-num">Phase 2</div><h4>Universe Assembly</h4><p>Assess structures (JV, distributor, alliance) and compare implications.</p><div class="phase-gate">Gate 2 · Universe Accepted</div></div>
+          <div class="phase-card reveal-up delay-3"><div class="phase-num">Phase 3</div><h4>Initial Screening</h4><p>Identify partners, review incentives, and assess governance risks.</p><div class="phase-gate">Gate 3 · Shortlist Confirmed</div></div>
+          <div class="phase-card reveal-up delay-4"><div class="phase-num">Phase 4</div><h4>Comparative Analysis</h4><p>Map decision rights, reserved matters, and exit protections.</p><div class="phase-gate">Gate 4 · Ranking Approved</div></div>
+          <div class="phase-card reveal-up delay-5"><div class="phase-num">Phase 5</div><h4>Selection &amp; Validation</h4><p>Align milestones, prepare negotiation matrix, and authorize execution.</p><div class="phase-gate">Gate 5 · Lead Approved</div></div>
+        </div>
+      </div>
+      <div class="pipeline-section reveal-up">
+        <div class="section-header"><div class="section-tag">Process</div><h2 class="section-title">How The Mandate Works</h2></div>
+        <div class="pipeline">
+          <div class="pipeline-step"><div class="pipeline-node"><span>1</span></div><div class="pipeline-line"></div><div class="pipeline-content"><h4>Deal Snapshot Intake</h4><p>You submit opportunity details and investment context. We confirm your mandate: return target, risk tolerance, and time horizon.</p></div></div>
+          <div class="pipeline-step"><div class="pipeline-node"><span>2</span></div><div class="pipeline-line"></div><div class="pipeline-content"><h4>Comparable Benchmarking</h4><p>We benchmark against similar transactions, structures, asset/business risk, and comparable return profiles.</p></div></div>
+          <div class="pipeline-step"><div class="pipeline-node"><span>3</span></div><div class="pipeline-line last"></div><div class="pipeline-content"><h4>Verdict &amp; Strategic Guidance</h4><p>We deliver where the deal is strong, where it breaks, what must be renegotiated, and whether better alternatives exist.</p></div></div>
+        </div>
+      </div>
+      <div class="service-cta reveal-up">
+        <p style="color:var(--text-muted);text-align:center;margin-bottom:1.5rem;">If you want a disciplined comparison before committing capital, submit your opportunity.</p>
+        <div class="cta-buttons">
+          <a href="#contact" class="btn-primary" data-page="contact">Request Comparable Analysis</a>
+          <a href="#case-studies" class="btn-ghost" data-page="case-studies">Review Mandate Cases</a>
+        </div>
+        <p class="response-note">We respond within 24–48 hours.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PAGE: EXECUTIVE ADVISORY ===================== -->
+  <section class="page" id="executive-advisory">
+    <div class="page-hero">
+      <div class="page-hero-bg"></div>
+      <div class="page-hero-content">
+        <div class="section-tag reveal-up">M20 Products &amp; Services</div>
+        <h1 class="page-title reveal-up delay-1">Executive Advisory (Scaling &amp; Partnerships)</h1>
+        <p class="page-subtitle reveal-up delay-2">When execution becomes the bottleneck, we step in as your senior advisory layer — aligning strategy, capital, and counterparties to move deals forward.</p>
+        <div class="hero-badges reveal-up delay-3"><span class="badge">Confidential</span><span class="badge">Investor-Aligned</span><span class="badge">Execution-Focused</span></div>
+        <a href="#contact" class="btn-primary reveal-up delay-4" data-page="contact">Request a Private Discussion</a>
+      </div>
+    </div>
+    <div class="section service-content">
+      <div class="reality-block reveal-up">
+        <div class="reality-label">The Reality of Scaling in the Region</div>
+        <h2>Scaling Your Business</h2>
+        <p>You have proven the model, built the foundation, and generated traction. Yet expansion introduces complexity — capital timing, partner selection, jurisdictional navigation, and governance under scale. Growth strategies fail for predictable reasons: capital is raised too early or too late, partnerships are misaligned, and expansion decisions are made without execution-grade structure.</p>
+      </div>
+      <div class="two-col-service">
+        <div class="service-col reveal-left">
+          <h3 class="col-title">Our Role</h3>
+          <p>We act as your execution-side advisory layer — supporting strategic decisions, partner alignment, and transaction structuring across UAE, Saudi Arabia, and Egypt. Utilizing our legal advisory partners.</p>
+        </div>
+        <div class="service-col reveal-right">
+          <h3 class="col-title">What You Get</h3>
+          <ul class="service-list">
+            <li>A clear execution roadmap with priorities and sequencing</li>
+            <li>Partner and counterparty screening before commitment</li>
+            <li>Capital structuring support (terms, governance, alignment)</li>
+            <li>Deal progression support through negotiation and closing</li>
+          </ul>
+        </div>
+      </div>
+      <div class="pipeline-section reveal-up">
+        <div class="section-header"><div class="section-tag">Architecture</div><h2 class="section-title">Executive Advisory Architecture</h2></div>
+        <div class="phase-grid six-phase">
+          <div class="phase-card reveal-up delay-1"><div class="phase-num">Phase 1</div><h4>Strategic Objective</h4><p>Define expansion goals, target geography, and control sensitivities.</p><div class="phase-gate">Gate 1 · Mandate Approved</div></div>
+          <div class="phase-card reveal-up delay-2"><div class="phase-num">Phase 2</div><h4>Model Selection</h4><p>Assess structures (JV, distributor, alliance) and compare implications.</p><div class="phase-gate">Gate 2 · Model Approved</div></div>
+          <div class="phase-card reveal-up delay-3"><div class="phase-num">Phase 3</div><h4>Counterparty Screening</h4><p>Identify partners, review incentives, and assess governance risks.</p><div class="phase-gate">Gate 3 · Shortlist Confirmed</div></div>
+          <div class="phase-card reveal-up delay-4"><div class="phase-num">Phase 4</div><h4>Structuring &amp; Control</h4><p>Map decision rights, reserved matters, and exit protections.</p><div class="phase-gate">Gate 4 · Structure Approved</div></div>
+          <div class="phase-card reveal-up delay-5"><div class="phase-num">Phase 5</div><h4>Negotiation &amp; Readiness</h4><p>Align milestones, prepare negotiation matrix, and authorize execution.</p><div class="phase-gate">Gate 5 · Execution Approved</div></div>
+          <div class="phase-card reveal-up" style="animation-delay:0.6s"><div class="phase-num">Phase 6</div><h4>Oversight &amp; Review</h4><p>Monitor milestones, track compliance, and escalate governance breaches.</p><div class="phase-gate">Gate 6 · Oversight Active</div></div>
+        </div>
+      </div>
+      <div class="pipeline-section reveal-up">
+        <div class="section-header"><div class="section-tag">Process</div><h2 class="section-title">How The Mandate Works</h2></div>
+        <div class="pipeline">
+          <div class="pipeline-step"><div class="pipeline-node"><span>1</span></div><div class="pipeline-line"></div><div class="pipeline-content"><h4>Strategic Alignment</h4><p>We define the expansion goal, constraints, and non-negotiables: capital, control, timeline, and jurisdiction.</p></div></div>
+          <div class="pipeline-step"><div class="pipeline-node"><span>2</span></div><div class="pipeline-line"></div><div class="pipeline-content"><h4>Execution Architecture</h4><p>We map the required workstreams: partners, structure, governance, and capital, and identify failure points early.</p></div></div>
+          <div class="pipeline-step"><div class="pipeline-node"><span>3</span></div><div class="pipeline-line last"></div><div class="pipeline-content"><h4>Transaction Support</h4><p>We support execution through counterparties, negotiation, and structuring, until the deal is either closed or rejected.</p></div></div>
+        </div>
+      </div>
+      <div class="service-cta reveal-up">
+        <blockquote class="service-quote">"If you're scaling, entering a new market, or structuring a partnership, we help you move with discipline, clarity, and investor-grade execution."</blockquote>
+        <div class="cta-buttons">
+          <a href="#contact" class="btn-primary" data-page="contact">Request a Private Discussion</a>
+          <a href="#case-studies" class="btn-ghost" data-page="case-studies">Review Mandate Cases</a>
+        </div>
+        <p class="response-note">We respond within 24–48 hours.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PAGE: BUSINESS ADVISORY ===================== -->
+  <section class="page" id="business-advisory">
+    <div class="page-hero">
+      <div class="page-hero-bg"></div>
+      <div class="page-hero-content">
+        <div class="section-tag reveal-up">M20 Products &amp; Services</div>
+        <h1 class="page-title reveal-up delay-1">Business Advisory (Growth &amp; Capital Strategy)</h1>
+        <p class="page-subtitle reveal-up delay-2">If you are architecting a new venture, M20 Capital Group provides the strategic advisory, capital architecture, and execution discipline required to build enduring value across the Middle East.</p>
+        <div class="hero-badges reveal-up delay-3"><span class="badge">Confidential</span><span class="badge">Conflict-Free</span><span class="badge">Mandate-Led</span></div>
+        <a href="#contact" class="btn-primary reveal-up delay-4" data-page="contact">Request a Private Discussion</a>
+      </div>
+    </div>
+    <div class="section service-content">
+      <div class="reality-block reveal-up">
+        <div class="reality-label">The Gap Between Vision and Execution</div>
+        <h2>Building Your Business</h2>
+        <p>You have the idea, the market insight, and the conviction. But transforming a concept into a fundable, structurally sound enterprise requires more than capital — it demands the right partners, governance framework, and execution roadmap from day one. Most ventures falter not from lack of vision, but from premature capital raises, misaligned partnerships, and structural decisions made without institutional-grade foresight.</p>
+        <p style="margin-top:1rem;color:var(--text-muted);">In the Middle East, these challenges are amplified. Jurisdiction complexity, governance gaps, and capital partner incentives create an environment where the wrong structure at the wrong time can erode years of value creation.</p>
+      </div>
+      <div class="two-col-service">
+        <div class="service-col reveal-left">
+          <h3 class="col-title">Our Role</h3>
+          <p>We act as your strategic advisory partner for high-stakes build and scale decisions — helping you structure, de-risk, and execute while protecting control, valuation, and long-term optionality.</p>
+          <p style="margin-top:1rem;">For Builders: We transform ideas into investable enterprises — architecting the capital structure, partnership framework, and governance foundation that institutional investors require.</p>
+        </div>
+        <div class="service-col reveal-right">
+          <h3 class="col-title">What You Get</h3>
+          <ul class="service-list">
+            <li>A structured build strategy aligned to your target outcomes and investor expectations</li>
+            <li>A clear capital and partnership roadmap (who to approach, when, and on what terms)</li>
+            <li>Risk-adjusted expansion or launch planning across UAE, KSA, and Egypt</li>
+            <li>Deal and partnership structuring support (terms, incentives, governance, control protections)</li>
+            <li>Executive-level guidance through decision points, negotiations, and execution phases</li>
+            <li>Exit optionality preservation — ensuring clean paths forward, legally, financially, and structurally</li>
+          </ul>
+        </div>
+      </div>
+      <div class="pipeline-section reveal-up">
+        <div class="section-header"><div class="section-tag">Architecture</div><h2 class="section-title">Business Advisory Architecture</h2></div>
+        <div class="phase-grid six-phase">
+          <div class="phase-card reveal-up delay-1"><div class="phase-num">Phase 1</div><h4>Business Diagnostic</h4><p>Assess business model, revenue drivers, and operational bottlenecks.</p><div class="phase-gate">Gate 1 · Diagnostic Accepted</div></div>
+          <div class="phase-card reveal-up delay-2"><div class="phase-num">Phase 2</div><h4>Growth Strategy</h4><p>Identify scalable initiatives and separate real growth from wishful thinking.</p><div class="phase-gate">Gate 2 · Strategy Approved</div></div>
+          <div class="phase-card reveal-up delay-3"><div class="phase-num">Phase 3</div><h4>Capital Strategy Design</h4><p>Evaluate internal funding vs. debt/equity. Map dilution and control implications.</p><div class="phase-gate">Gate 3 · Capital Strategy Approved</div></div>
+          <div class="phase-card reveal-up delay-4"><div class="phase-num">Phase 4</div><h4>Partner / Capital Fit</h4><p>Define investor profile and assess fit by stage, sector, and horizon.</p><div class="phase-gate">Gate 4 · Criteria Approved</div></div>
+          <div class="phase-card reveal-up delay-5"><div class="phase-num">Phase 5</div><h4>Transaction Readiness</h4><p>Prepare growth narrative, align financial case, and sharpen exit logic.</p><div class="phase-gate">Gate 5 · Readiness Approved</div></div>
+          <div class="phase-card reveal-up" style="animation-delay:0.6s"><div class="phase-num">Phase 6</div><h4>Execution &amp; Review</h4><p>Monitor execution, review funding progress, and test milestone achievement.</p><div class="phase-gate">Gate 6 · Support Active</div></div>
+        </div>
+      </div>
+      <div class="pipeline-section reveal-up">
+        <div class="section-header"><div class="section-tag">Process</div><h2 class="section-title">How The Mandate Works</h2></div>
+        <div class="pipeline">
+          <div class="pipeline-step"><div class="pipeline-node"><span>1</span></div><div class="pipeline-line"></div><div class="pipeline-content"><h4>Strategy Calibration</h4><p>We define your concept or expansion thesis, market sizing, capital requirements, and execution timeline.</p></div></div>
+          <div class="pipeline-step"><div class="pipeline-node"><span>2</span></div><div class="pipeline-line"></div><div class="pipeline-content"><h4>Structure &amp; Capital Architecture</h4><p>We architect your capital stack and partnership terms, governance framework, incentive alignment, and control protections.</p></div></div>
+          <div class="pipeline-step"><div class="pipeline-node"><span>3</span></div><div class="pipeline-line last"></div><div class="pipeline-content"><h4>Execution Support</h4><p>We guide your negotiations and due diligence, capital deployment, milestone delivery, and exit optionality.</p></div></div>
+        </div>
+      </div>
+      <div class="service-cta reveal-up">
+        <p style="color:var(--text-muted);text-align:center;margin-bottom:1.5rem;">We work with a limited number of mandates annually to ensure the depth of engagement our clients require.</p>
+        <div class="cta-buttons">
+          <a href="#contact" class="btn-primary" data-page="contact">Request a Private Discussion</a>
+          <a href="#case-studies" class="btn-ghost" data-page="case-studies">Review Mandate Cases</a>
+        </div>
+        <p class="response-note">We respond within 24–48 hours.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PAGE: CASE STUDIES ===================== -->
+  <section class="page" id="case-studies">
+    <div class="page-hero">
+      <div class="page-hero-bg"></div>
+      <div class="page-hero-content">
+        <div class="section-tag reveal-up">M20 Research &amp; Resources</div>
+        <h1 class="page-title reveal-up delay-1">Investment Case Studies</h1>
+        <p class="page-subtitle reveal-up delay-2">Institutional Mandate Reviews — Representative Mandates Screened Prior to Public Market Exposure</p>
+      </div>
+    </div>
+    <div class="section">
+      <div class="case-studies-grid">
+        <div class="case-card reveal-up delay-1">
+          <div class="case-tag">Screened Market / Off-Market</div>
+          <h3>GCC Industrial Asset — Pre-Market Access</h3>
+          <div class="case-meta">
+            <span>Private Investment Holding (UAE)</span>
+            <span class="case-capital">Deployable Capital: $120M</span>
+          </div>
+          <div class="case-section">
+            <h4>Mandate Objective</h4>
+            <p>Acquire stabilized income-producing exposure without entering competitive broker-led listing cycles.</p>
+          </div>
+          <div class="case-section">
+            <h4>M20 Screening &amp; Structuring</h4>
+            <ul>
+              <li>Independent rental yield validation vs advertised projections</li>
+              <li>Service charge and sinking fund audit</li>
+              <li>Negotiated block pricing discount before public listing</li>
+              <li>Stress-tested vacancy exposure under supply pipeline expansion</li>
+            </ul>
+          </div>
+          <div class="case-deployed">Capital Deployed: $32M</div>
+          <div class="case-outcomes">
+            <div class="outcome"><span class="outcome-val">11%</span><span class="outcome-label">Blended Entry Discount</span></div>
+            <div class="outcome"><span class="outcome-val">6.4%</span><span class="outcome-label">Stabilized Net Yield</span></div>
+          </div>
+          <ul class="case-results">
+            <li>Preserved downside during 2023 rental moderation cycle</li>
+            <li>Avoided auction-driven pricing inflation</li>
+          </ul>
+        </div>
+
+        <div class="case-card reveal-up delay-2">
+          <div class="case-tag">Infrastructure / Vision 2030</div>
+          <h3>Mid-Cap Sports Infrastructure Expansion — Riyadh</h3>
+          <div class="case-meta">
+            <span>Regional Strategic Investor (KSA)</span>
+            <span class="case-capital">Deployable Capital: $220M</span>
+          </div>
+          <div class="case-section">
+            <h4>Mandate Objective</h4>
+            <p>Access exposure to Vision 2030-aligned sports infrastructure without public fund structures.</p>
+          </div>
+          <div class="case-section">
+            <h4>Opportunity Presented</h4>
+            <p>Minority participation in privately held sports facility operator expanding under municipal concession framework.</p>
+          </div>
+          <div class="case-section">
+            <h4>M20 Screening &amp; Structuring</h4>
+            <ul>
+              <li>Regulatory concession term validation</li>
+              <li>Revenue durability assessment under attendance sensitivity scenarios</li>
+              <li>Negotiated board oversight rights</li>
+              <li>Phased capital injection tied to milestone execution</li>
+            </ul>
+          </div>
+          <div class="case-deployed">Capital Deployed: $18M</div>
+          <div class="case-outcomes">
+            <div class="outcome"><span class="outcome-val">19%</span><span class="outcome-label">IRR over 36 months</span></div>
+            <div class="outcome"><span class="outcome-val">KPI</span><span class="outcome-label">Linked Downside Triggers</span></div>
+          </div>
+          <ul class="case-results">
+            <li>Secured entry prior to sovereign co-investor participation</li>
+            <li>Governance oversight reduced execution volatility</li>
+          </ul>
+        </div>
+
+        <div class="case-card reveal-up delay-3">
+          <div class="case-tag">Consumer / Emerging Markets</div>
+          <h3>Consumer Distribution Platform — Cairo</h3>
+          <div class="case-meta">
+            <span>Regional Family Office</span>
+            <span class="case-capital">Emerging Markets Allocation: $80M</span>
+          </div>
+          <div class="case-section">
+            <h4>Mandate Objective</h4>
+            <p>Gain exposure to Egyptian consumer demand growth while mitigating currency and liquidity risk.</p>
+          </div>
+          <div class="case-section">
+            <h4>Opportunity Presented</h4>
+            <p>Minority stake in Cairo-based FMCG distribution platform undergoing operational consolidation.</p>
+          </div>
+          <div class="case-section">
+            <h4>M20 Screening &amp; Structuring</h4>
+            <ul>
+              <li>FX stress testing under EGP volatility scenarios</li>
+              <li>Working capital cycle audit</li>
+              <li>Embedded dividend protection covenant</li>
+              <li>Structured staged capital deployment to reduce currency exposure</li>
+            </ul>
+          </div>
+          <div class="case-deployed">Capital Deployed: $6.5M</div>
+          <div class="case-outcomes">
+            <div class="outcome"><span class="outcome-val">4.9x</span><span class="outcome-label">Entry EBITDA (vs 6.3x benchmark)</span></div>
+            <div class="outcome"><span class="outcome-val">24%</span><span class="outcome-label">Capital Appreciation, 30 months</span></div>
+          </div>
+          <ul class="case-results">
+            <li>Dividend yield floor embedded in shareholder agreement</li>
+            <li>Currency-adjusted downside exposure materially reduced</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Testimonials -->
+      <div class="section testimonials-section">
+        <div class="section-header reveal-up">
+          <div class="section-tag">Clients' Perspectives</div>
+          <h2 class="section-title">Discreet Feedback</h2>
+          <p class="section-sub">From investors and operators who engaged M20 for independent review, diligence, and strategic advisory.</p>
+        </div>
+        <div class="testimonials-grid">
+          <div class="testimonial-card reveal-up delay-1">
+            <div class="testimonial-quote-mark">"</div>
+            <p>M20 identified risks that were not visible in the materials provided by the deal sponsors. Their analysis changed our perspective before capital was committed.</p>
+            <div class="testimonial-author">GCC-Based Family Office Principal</div>
+          </div>
+          <div class="testimonial-card reveal-up delay-2">
+            <div class="testimonial-quote-mark">"</div>
+            <p>Their due diligence was completely independent and uncovered exposures we had overlooked. It helped us challenge the exit assumptions and avoid a potentially costly misstep.</p>
+            <div class="testimonial-author">Private Investor Allocating Capital</div>
+          </div>
+          <div class="testimonial-card reveal-up delay-3">
+            <div class="testimonial-quote-mark">"</div>
+            <p>M20's review was valuable because it focused on what was not disclosed and what was unlikely to unfold as presented. That level of scrutiny is rare.</p>
+            <div class="testimonial-author">Multi-Company Board Member</div>
+          </div>
+          <div class="testimonial-card reveal-up delay-4">
+            <div class="testimonial-quote-mark">"</div>
+            <p>The team's scrutiny helped us avoid committing to an expansion that sounded attractive on paper but had critical weaknesses in execution, timing, and downside protection.</p>
+            <div class="testimonial-author">Entrepreneur Evaluating New Market Expansion</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PAGE: LIBRARY ===================== -->
+  <section class="page" id="library">
+    <div class="page-hero">
+      <div class="page-hero-bg"></div>
+      <div class="page-hero-content">
+        <div class="section-tag reveal-up">M20 Research &amp; Resources</div>
+        <h1 class="page-title reveal-up delay-1">M20 Intelligence Library</h1>
+        <p class="page-subtitle reveal-up delay-2">In-depth market analysis and research guiding disciplined capital allocations across the Middle East</p>
+      </div>
+    </div>
+    <div class="section">
+      <div class="library-grid">
+        <div class="library-category reveal-up delay-1">
+          <div class="lib-cat-header">Investment Guidelines — MENA Region</div>
+          <div class="lib-items">
+            <div class="lib-item" data-tilt>
+              <div class="lib-item-icon">📄</div>
+              <div class="lib-item-text">
+                <h4>The GCC Capital Rotation Playbook</h4>
+                <p>Strategic framework for navigating capital cycles across GCC markets</p>
+              </div>
+              <div class="lib-item-arrow">→</div>
+            </div>
+            <div class="lib-item" data-tilt>
+              <div class="lib-item-icon">📄</div>
+              <div class="lib-item-text">
+                <h4>Saudi Vision 2030: The Second Order Investment</h4>
+                <p>Identifying structural opportunities beneath the headline narrative</p>
+              </div>
+              <div class="lib-item-arrow">→</div>
+            </div>
+            <div class="lib-item" data-tilt>
+              <div class="lib-item-icon">📄</div>
+              <div class="lib-item-text">
+                <h4>Egypt's Structural Reset</h4>
+                <p>Capital allocation framework for Egypt's post-reform economy</p>
+              </div>
+              <div class="lib-item-arrow">→</div>
+            </div>
+            <div class="lib-item" data-tilt>
+              <div class="lib-item-icon">📄</div>
+              <div class="lib-item-text">
+                <h4>UAE Regulatory Alpha</h4>
+                <p>How regulatory changes in the UAE create asymmetric opportunities</p>
+              </div>
+              <div class="lib-item-arrow">→</div>
+            </div>
+            <div class="lib-item" data-tilt>
+              <div class="lib-item-icon">📄</div>
+              <div class="lib-item-text">
+                <h4>Cross-Border Capital Flow between UAE, KSA, Egypt</h4>
+                <p>The hidden flows shaping regional investment allocation</p>
+              </div>
+              <div class="lib-item-arrow">→</div>
+            </div>
+          </div>
+        </div>
+        <div class="library-category reveal-up delay-2">
+          <div class="lib-cat-header">Institutional Due Diligence — MENA Framework</div>
+          <div class="lib-items">
+            <div class="lib-item" data-tilt>
+              <div class="lib-item-icon">📄</div>
+              <div class="lib-item-text">
+                <h4>Family Office Allocation Strategy in the Middle East</h4>
+                <p>Structured approaches for HNWI and family office capital deployment</p>
+              </div>
+              <div class="lib-item-arrow">→</div>
+            </div>
+            <div class="lib-item" data-tilt>
+              <div class="lib-item-icon">📄</div>
+              <div class="lib-item-text">
+                <h4>The Exit Discipline Manual</h4>
+                <p>When to hold, renegotiate, or exit — a decision framework</p>
+              </div>
+              <div class="lib-item-arrow">→</div>
+            </div>
+            <div class="lib-item" data-tilt>
+              <div class="lib-item-icon">📄</div>
+              <div class="lib-item-text">
+                <h4>Asymmetric Opportunities in GCC</h4>
+                <p>Identifying high return / limited downside structures in private markets</p>
+              </div>
+              <div class="lib-item-arrow">→</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subscribe -->
+      <div class="subscribe-section reveal-up">
+        <h2>Subscribe to Get Exclusive Updates</h2>
+        <p>Join the M20 mailing list to receive institutional-grade intelligence directly in your inbox.</p>
+        <div class="subscribe-form">
+          <input type="email" placeholder="Your email address" class="subscribe-input" id="libEmail"/>
+          <button class="btn-primary" id="libSubscribe">Join Our Mailing List</button>
+        </div>
+        <p class="subscribe-note" id="libConfirm" style="display:none;color:var(--gold);">✓ Thank you for subscribing.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PAGE: ANALYZE A DEAL ===================== -->
+  <section class="page" id="analyze-deal">
+    <div class="page-hero">
+      <div class="page-hero-bg"></div>
+      <div class="page-hero-content">
+        <div class="section-tag reveal-up">M20 Research &amp; Resources</div>
+        <h1 class="page-title reveal-up delay-1">Analyze a Deal</h1>
+        <p class="page-subtitle reveal-up delay-2">Get Your Free Investment Snapshot Today</p>
+      </div>
+    </div>
+    <div class="section">
+      <div class="analyze-content">
+        <div class="analyze-text reveal-left">
+          <h2>Receive a Personalized Investment Intelligence Snapshot</h2>
+          <p class="lead-text">Based on the latest market trends and themes using the same analytical roadmap applied in the best investment institutions and advisory firms.</p>
+          <div class="gold-line"></div>
+          <p>Subscribe today to get the MENA Guidelines by Email</p>
+          <p style="margin-top:1rem;color:var(--gold);font-style:italic;">"Built by an Investment Advisor. Grounded in real market data. Designed for real decisions."</p>
+          <div class="analyze-features">
+            <div class="analyze-feature">
+              <div class="feature-dot"></div>
+              <span>Delivered within 24 hours</span>
+            </div>
+            <div class="analyze-feature">
+              <div class="feature-dot"></div>
+              <span>Tailored to your investment profile</span>
+            </div>
+            <div class="analyze-feature">
+              <div class="feature-dot"></div>
+              <span>Institutional-grade analysis framework</span>
+            </div>
+            <div class="analyze-feature">
+              <div class="feature-dot"></div>
+              <span>Assess the viability of your investment deal</span>
+            </div>
+          </div>
+        </div>
+        <div class="analyze-form-box reveal-right">
+          <div class="form-box-inner">
+            <h3>Get Your Free Investment Snapshot</h3>
+            <p>Enter your email to receive your personalized MENA investment intelligence guidelines.</p>
+            <input type="email" placeholder="Your email address" class="form-input" id="analyzeEmail"/>
+            <button class="btn-primary full-width" id="analyzeSubscribe">Subscribe &amp; Get My Snapshot</button>
+            <p class="form-confirm" id="analyzeConfirm" style="display:none;">✓ Check your email within 24 hours.</p>
+            <p class="form-disclaimer">Your information is kept strictly confidential. No spam, no third parties.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PAGE: CONTACT ===================== -->
+  <section class="page" id="contact">
+    <div class="page-hero">
+      <div class="page-hero-bg"></div>
+      <div class="page-hero-content">
+        <div class="section-tag reveal-up">Get in Touch</div>
+        <h1 class="page-title reveal-up delay-1">Discuss a Potential Opportunity</h1>
+        <p class="page-subtitle reveal-up delay-2">We are here to help you with any questions or consulting needs. Feel free to reach out to us for personalized assistance.</p>
+      </div>
+    </div>
+    <div class="section">
+      <div class="contact-layout">
+        <div class="contact-form-area reveal-left">
+          <div class="contact-form-box">
+            <div class="form-row">
+              <div class="form-group">
+                <label>First Name *</label>
+                <input type="text" class="form-input" id="firstName" placeholder="Enter first name"/>
+              </div>
+              <div class="form-group">
+                <label>Last Name *</label>
+                <input type="text" class="form-input" id="lastName" placeholder="Enter last name"/>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Email *</label>
+              <input type="email" class="form-input" id="contactEmail" placeholder="your@email.com"/>
+            </div>
+            <div class="form-group">
+              <label>Phone</label>
+              <input type="tel" class="form-input" id="contactPhone" placeholder="+971 (or your country code)"/>
+            </div>
+            <div class="form-group">
+              <label>Message Purpose</label>
+              <select class="form-input form-select" id="messagePurpose">
+                <option value="">Select a purpose...</option>
+                <option>Screened Off-Market Opportunities</option>
+                <option>Investment Portfolio Consultation</option>
+                <option>IES Due Diligence &amp; Deal Validation</option>
+                <option>IES Opportunities &amp; Comparable Analysis</option>
+                <option>Executive Advisory</option>
+                <option>Business Advisory</option>
+                <option>General Inquiry</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Message</label>
+              <textarea class="form-input form-textarea" id="contactMessage" placeholder="Describe your inquiry or investment context..." rows="5"></textarea>
+            </div>
+            <button class="btn-primary full-width" id="contactSubmit">Submit Inquiry</button>
+            <div class="form-confirm" id="contactConfirm" style="display:none;">
+              ✓ Thank you. We will respond within 24–48 hours.
+            </div>
+          </div>
+        </div>
+        <div class="contact-info-area reveal-right">
+          <div class="contact-info-box">
+            <h3>M20 Capital Group</h3>
+            <p class="contact-tagline">Independent Investment Advisory</p>
+            <div class="contact-detail">
+              <div class="contact-icon">✉</div>
+              <div>
+                <div class="contact-detail-label">Email</div>
+                <a href="mailto:support@m20capitalgroup.com" class="contact-detail-val">support@m20capitalgroup.com</a>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-icon">◎</div>
+              <div>
+                <div class="contact-detail-label">Address</div>
+                <div class="contact-detail-val">Hamdan Bin Mohammed St<br/>Al Danah — Zone 1<br/>Abu Dhabi, UAE</div>
+              </div>
+            </div>
+            <div class="contact-separator"></div>
+            <div class="contact-principles">
+              <div class="principle"><span class="principle-dot"></span>Confidential</div>
+              <div class="principle"><span class="principle-dot"></span>No Obligation</div>
+              <div class="principle"><span class="principle-dot"></span>Conflict-Free</div>
+              <div class="principle"><span class="principle-dot"></span>Investor-Aligned</div>
+            </div>
+            <div class="contact-social">
+              <a href="#" class="social-link">LinkedIn</a>
+              <a href="#" class="social-link">Facebook</a>
+              <a href="#" class="social-link">Instagram</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <div class="footer-logo">
+          <span class="logo-m20">M20.</span>
+          <span class="logo-sub">Capital Group</span>
+        </div>
+        <p class="footer-tagline">Independent Investment Advisory</p>
+        <p class="footer-desc">Private investment advisory serving HNWIs and family offices across UAE, Saudi Arabia, and Egypt.</p>
+        <a href="#contact" class="btn-gold-sm" data-page="contact">Join The Success!</a>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title">Products &amp; Services</div>
+        <a href="#screened-off-market" class="footer-link" data-page="screened-off-market">Screened Off-Market</a>
+        <a href="#investment-portfolio" class="footer-link" data-page="investment-portfolio">Investment Portfolio</a>
+        <a href="#due-diligence" class="footer-link" data-page="due-diligence">IES Due Diligence</a>
+        <a href="#comparable-analysis" class="footer-link" data-page="comparable-analysis">Comparable Analysis</a>
+        <a href="#executive-advisory" class="footer-link" data-page="executive-advisory">Executive Advisory</a>
+        <a href="#business-advisory" class="footer-link" data-page="business-advisory">Business Advisory</a>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title">Resources</div>
+        <a href="#case-studies" class="footer-link" data-page="case-studies">Investment Case Studies</a>
+        <a href="#library" class="footer-link" data-page="library">M20 Library</a>
+        <a href="#analyze-deal" class="footer-link" data-page="analyze-deal">Analyze a Deal</a>
+        <a href="#who-we-are" class="footer-link" data-page="who-we-are">Who We Are</a>
+        <a href="#our-team" class="footer-link" data-page="our-team">Our Team</a>
+        <a href="#contact" class="footer-link" data-page="contact">Contact</a>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title">Contact</div>
+        <p class="footer-contact-info"><a href="mailto:support@m20capitalgroup.com">support@m20capitalgroup.com</a></p>
+        <p class="footer-contact-info">Hamdan Bin Mohammed St<br/>Al Danah — Zone 1<br/>Abu Dhabi, UAE</p>
+        <div class="footer-social">
+          <a href="#" class="footer-social-link">in</a>
+          <a href="#" class="footer-social-link">f</a>
+          <a href="#" class="footer-social-link">ig</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 by M20 Capital Group. Private Investment Advisory.</span>
+      <span>Designed for institutional excellence.</span>
+    </div>
+  </footer>
+
+  <!-- Page loader -->
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-inner">
+      <div class="loader-logo">M20</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
